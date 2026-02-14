@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To Do List</title>
+  <link rel="stylesheet" href="/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="app">
+    <header>
+      <h1>To Do List</h1>
+      <button id="theme-btn" aria-label="Switch theme"></button>
+    </header>
+
+    <button id="toggle-form-btn">Add a task</button>
+
+    <form id="todo-form" class="form-hidden">
+      <input id="todo-input" type="text" placeholder="what needs to be done?" autocomplete="off" />
+      <textarea id="todo-desc" placeholder="description (optional)" rows="2"></textarea>
+      <div class="form-options">
+        <input id="todo-date" type="date" />
+        <select id="todo-urgency">
+          <option value="low">Low</option>
+          <option value="medium" selected>Medium</option>
+          <option value="high">High</option>
+        </select>
+      </div>
+      <button type="submit" id="add-btn" aria-label="Add task">+</button>
+    </form>
+
+    <ul id="todo-list"></ul>
+
+    <p id="empty-state" class="empty">nothing here — enjoy the calm ✦</p>
+  </div>
+
+  <script type="module" src="/main.js"></script>
+</body>
+
+</html>
